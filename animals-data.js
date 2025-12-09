@@ -1,0 +1,297 @@
+// Animal data with YouTube videos - 6 animals per category
+const animals = [
+    // ===== CRITICALLY ENDANGERED (Red - 6 animals) =====
+    {
+        id: 1,
+        name: "Amur Leopard",
+        scientificName: "Panthera pardus orientalis",
+        status: "critically-endangered",
+        population: "Approximately 100 individuals",
+        habitat: "Temperate forests of the Russian Far East",
+        threats: "Poaching, habitat loss, prey depletion",
+        description: "The Amur leopard is one of the world's most endangered big cats, with a population of only around 100 individuals remaining in the wild. They are known for their beautiful spotted coats that help them blend into their forest habitat.",
+        image: "/pic/al.jpg",
+        video: "https://www.youtube.com/embed/dXAmEDFFero"
+    },
+    {
+        id: 2,
+        name: "Sumatran Tiger",
+        scientificName: "Panthera tigris sondaica",
+        status: "critically-endangered",
+        population: "Fewer than 400 individuals",
+        habitat: "Sumatran forests, Indonesia",
+        threats: "Poaching, habitat loss, human-wildlife conflict",
+        description: "The Sumatran tiger is the smallest of all tiger subspecies and the only one remaining in Indonesia after the extinction of the Bali and Javan tigers. They have darker orange fur and more stripes than other tigers.",
+        image: "/pic/sumti.jpg",
+        video: "https://www.youtube.com/embed/6Jloa6lCp08"
+    },
+    {
+        id: 3,
+        name: "Vaquita",
+        scientificName: "Phocoena sinus",
+        status: "critically-endangered",
+        population: "Fewer than 10 individuals",
+        habitat: "Northern Gulf of California, Mexico",
+        threats: "Bycatch in illegal gillnets",
+        description: "The vaquita is the world's most endangered marine mammal and the smallest cetacean. They are known for the dark rings around their eyes and lips.",
+        image: "/pic/vaquita.png",
+        video: "https://www.youtube.com/embed/GSvTeoiCvaQ"
+    },
+    {
+        id: 4,
+        name: "Javan Rhino",
+        scientificName: "Rhinoceros sondaicus",
+        status: "critically-endangered",
+        population: "Around 75 individuals",
+        habitat: "Lowland tropical forests of Java, Indonesia",
+        threats: "Poaching, habitat loss, natural disasters",
+        description: "The Javan rhino is one of the rarest large mammals on Earth. They have a single horn and loose skin folds that give them an armored appearance.",
+        image: "/pic/javanrhino.jpg",
+        video: "https://www.youtube.com/embed/Yk_H4kn4vL8"
+    },
+    {
+        id: 5,
+        name: "Saola",
+        scientificName: "Pseudoryx nghetinhensis",
+        status: "critically-endangered",
+        population: "Unknown, likely fewer than 100",
+        habitat: "Annamite Mountains of Vietnam and Laos",
+        threats: "Hunting, habitat loss",
+        description: "The saola, also known as the Asian unicorn, was only discovered by science in 1992. It is one of the world's rarest large mammals.",
+        image: "/pic/saola.jpg",
+        video: "https://www.youtube.com/embed/dsJHaeV7mSA"
+    },
+    {
+        id: 6,
+        name: "Sumatran Orangutan",
+        scientificName: "Pongo abelii",
+        status: "critically-endangered",
+        population: "Around 14,000 individuals",
+        habitat: "Sumatran rainforests, Indonesia",
+        threats: "Deforestation for palm oil, illegal pet trade",
+        description: "Sumatran orangutans are slightly smaller than their Bornean cousins and have longer facial hair. They are highly intelligent and use tools.",
+        image: "/pic/sumor.jpg",
+        video: "https://www.youtube.com/embed/z6bNiLy-aWw"
+    },
+    // ===== ENDANGERED (Orange - 6 animals) =====
+    {
+        id: 7,
+        name: "Mountain Gorilla",
+        scientificName: "Gorilla beringei beringei",
+        status: "endangered",
+        population: "Around 1,000 individuals",
+        habitat: "Volcanic mountains of Central Africa",
+        threats: "Habitat loss, poaching, disease",
+        description: "Mountain gorillas live in the high-altitude forests of Central Africa. They have thicker fur than other gorillas to withstand colder temperatures.",
+        image: "/pic/mntgor.jpg",
+        video: "https://www.youtube.com/embed/rHhSCO5-3Pg"
+    },
+    {
+        id: 8,
+        name: "Blue Whale",
+        scientificName: "Balaenoptera musculus",
+        status: "endangered",
+        population: "10,000-25,000 individuals",
+        habitat: "All oceans except the Arctic",
+        threats: "Ship strikes, entanglement in fishing gear, ocean noise",
+        description: "The blue whale is the largest animal ever known to have existed, reaching lengths of up to 100 feet and weights of 200 tons.",
+        image: "/pic/bluewhale.jpg",
+        video: "https://www.youtube.com/embed/bgiPTUy2Rq"
+    },
+    {
+        id: 9,
+        name: "Iberian Lynx",
+        scientificName: "Lynx pardinus",
+        status: "endangered",
+        population: "Around 1,100 individuals",
+        habitat: "Mediterranean woodlands of Spain and Portugal",
+        threats: "Decline of rabbit populations, habitat loss",
+        description: "The Iberian lynx is the world's most endangered feline species. Conservation efforts have helped increase their population.",
+        image: "/pic/lynx.jpg",
+        video: "https://www.youtube.com/embed/6XcKszhSs4E"
+    },
+    {
+        id: 10,
+        name: "Snow Leopard",
+        scientificName: "Panthera uncia",
+        status: "endangered",
+        population: "4,000-6,500 individuals",
+        habitat: "Mountain ranges of Central and South Asia",
+        threats: "Poaching, habitat loss, climate change",
+        description: "Snow leopards are perfectly adapted to life in the cold, high mountains with their thick fur and wide, fur-covered feet.",
+        image: "/pic/snowle.jpg",
+        video: "https://www.youtube.com/embed/JTlveCrymV8"
+    }, 
+    {
+        id: 11,
+        name: "African Wild Dog",
+        scientificName: "Lycaon pictus",
+        status: "endangered",
+        population: "Around 6,600 individuals",
+        habitat: "Sub-Saharan Africa",
+        threats: "Habitat loss, human-wildlife conflict, disease",
+        description: "African wild dogs are highly social animals known for their unique painted coat patterns and cooperative hunting strategies.",
+        image: "/pic/afwilddog.jpg",
+        video: "https://www.youtube.com/embed/82kQTkWnKwg"
+    },
+    {
+        id: 12,
+        name: "Arabian Oryx",
+        scientificName: "Oryx leucoryx",
+        status: "endangered",
+        population: "1100 individuals",
+        habitat: "Deserts and steppe areas of the Arabian Peninsula",
+        threats: "Commercial developement ,climate change",
+        description: "The Arabian oryx or white oryx is a medium-sized antelope with a distinct shoulder bump, long, straight horns, and a tufted tail.",
+        image: "/pic/oryx.jpg",
+        video: "https://www.youtube.com/embed/i5csDd9-9M4"
+    },
+
+    // ===== VULNERABLE (Yellow - 6 animals) =====
+    {
+        id: 13,
+        name: "Giant Panda",
+        scientificName: "Ailuropoda melanoleuca",
+        status: "vulnerable",
+        population: "Around 1,800 individuals",
+        habitat: "Mountain forests of central China",
+        threats: "Habitat fragmentation, low birth rate",
+        description: "Giant pandas are known for their distinctive black and white coloring. Despite being carnivores, they eat almost exclusively bamboo.",
+        image: "/pic/giantpanda.png?text=Giant+panda",
+        video: "https://www.youtube.com/embed/dqT-UlYlg1s"
+    },
+    {
+        id: 14,
+        name: "Walrus",
+        scientificName: "Odobenus rosmarus",
+        status: "vulnerable",
+        population: "112,500 individuals",
+        habitat: "Arctic & subarctic waters of the Northern Hemisphere",
+        threats: "climate change,pollution",
+        description: "walruses are known for its massive body, thick blubber, prominent downward-pointing tusks both sexes, and a distinctive broad muzzle with hundreds of stiff, sensitive whiskers used to find food on the seafloor.",
+        image: "/pic/walrus.jpg",
+        video: "https://www.youtube.com/embed/BL5NohNcofI"
+    },
+    {
+        id: 15,
+        name: "Lion",
+        scientificName: "Panthera leo",
+        status: "vulnerable",
+        population: "Decreasing - 23,000 individuals",
+        habitat: "Sub-Saharan Africa, India",
+        threats: "residential/commercial develpoment,habitat loss",
+        description: "Lions are known as the 'king of jungles'due to their majestic appearance (mane resembling a crown), powerful roar, and social structure.",
+        image: "/pic/lion.jpg",
+        video: "https://www.youtube.com/embed/OMkEVX23BdM"
+    },
+    {
+        id: 16,
+        name: "Cheetah",
+        scientificName: "Acinonyx jubatus",
+        status: "vulnerable",
+        population: "Around 6,500 individuals",
+        habitat: "African savannas and Iranian deserts",
+        threats: "Habitat loss, human-wildlife conflict, illegal pet trade",
+        description: "Cheetahs are the fastest land animals, capable of reaching speeds up to 70 mph. They have distinctive black tear marks on their faces.",
+        image: "/pic/cheetah.jpg",
+        video: "https://www.youtube.com/embed/N7e_lDDojas"
+    },
+    {
+        id: 17,
+        name: "Polar Bear",
+        scientificName: "Ursus maritimus",
+        status: "vulnerable",
+        population: "22,000-31,000 individuals",
+        habitat: "Arctic region",
+        threats: "Climate change, habitat loss, pollution",
+        description: "Polar bears are the largest land carnivores and are perfectly adapted to life in the Arctic with their thick fur and layer of blubber.",
+        image: "/pic/polarbear.jpg",
+        video: "https://www.youtube.com/embed/1zRGzlWqce4"
+    },
+    {
+        id: 18,
+        name: "Hippopotamus",
+        scientificName: "Hippopotamus amphibius",
+        status: "vulnerable",
+        population: "115,000-130,000 individuals",
+        habitat: "Rivers and lakes in sub-Saharan Africa",
+        threats: "Habitat loss, poaching for ivory",
+        description: "Hippopotamuses are large, mostly herbivorous mammals. Despite their bulky shape, they can run surprisingly fast on land.",
+        image: "/pic/hippo.jpg",
+        video: "https://www.youtube.com/embed/178R68TMOag"
+    },
+
+    // ===== NEAR THREATENED (Green - 6 animals) =====
+    {
+        id: 19,
+        name: "American Bison",
+        scientificName: "Bison bison",
+        status: "near-threatened",
+        population: "Around 31,000 individuals",
+        habitat: "Grasslands of North America",
+        threats: "Genetic diversity loss, habitat fragmentation",
+        description: "American bison are the largest mammals in North America. They once roamed the continent in massive herds numbering millions.",
+        image: "/pic/bison.jpg",
+        video: "https://www.youtube.com/embed/Ic-1KYv8t98"
+    },
+    {
+        id: 20,
+        name: "Tufted Deer",
+        scientificName: "Elaphodus cephalophus",
+        status: "near-threatened",
+        population: "400,000 individuals",
+        habitat: "mountainous regions of southern and central China",
+        threats: "Climate change. hunting",
+        description: "The tufted deer is a small species of deer characterized by a prominent tuft of black hair on its forehead and fang-like canines.",
+        image: "/pic/tuftedeer.jpg",
+        video: "https://www.youtube.com/embed/A6eQiZH_syI"
+    },
+    {
+        id: 21,
+        name: "Plains Zebra",
+        scientificName: "Equus quagga",
+        status: "near-threatened",
+        population: "Around 500,000 individuals",
+        habitat: "Grasslands and savannas of Eastern and Southern Africa",
+        threats: "Habitat loss, hunting, drought",
+        description: "Plains zebras are known for their distinctive black and white stripes. Each zebra has a unique stripe pattern like human fingerprints.",
+        image: "/pic/zebra.jpg",
+        video: "https://www.youtube.com/embed/bLEhFFQrNDQ"
+    },
+    {
+        id: 22,
+        name: "Tibetan Macaque",
+        scientificName: "Macaca thibetana",
+        status: "near-threatened",
+        population: "Around 10,000 individuals",
+        habitat: "China's mountainous subtropical broadleaf and mixed deciduous forests",
+        threats: "Habitat loss,Commercial development",
+        description: "The Tibetan macaque is China's largest macaque species, known for its thick fur, diurnal, ground-dwelling habits, and complex social groups with male 'bridging' (carrying infants).",
+        image: "/pic/tibet.jpg",
+        video: "https://www.youtube.com/embed/zKuK6Whi5Ss"
+    },
+    {
+        id: 23,
+        name: "Southern Pudu",
+        scientificName: "Pudu puda",
+        status: "near-threatened",
+        population: "less than 10,000 individuals",
+        habitat: "Humid Rainforests and Valdivian forests of southern Chile and southwestern Argentina",
+        threats: "Habitat loss, human-wildlife conflict,commercial development",
+        description: "Southern Pudu is the world's smallest deer,known for its stocky build, reddish-brown coat, short legs, and solitary nature, using tunnels in dense undergrowth for movement.",
+        image: "/pic/pudu.jpg",
+        video: "https://www.youtube.com/embed/2JAc1D3F9r8"
+    },
+    {
+        id: 24,
+        name: "Lesser Flamingo",
+        scientificName: "Phoeniconaias minor",
+        status: "near-threatened",
+        population: "2,220,000-3,240,000 individuals",
+        habitat: "shallow, highly alkaline or saline lakes, lagoons, and mudflats across Africa and India",
+        threats: "Habitat loss, pollution, human disturbance",
+        description: "The lesser flamingo is a tall, large-bodied bird with a long neck and small head and have pale pink plumage, legs, and bills and are the brightest of all other flamingos.",
+        image: "/pic/lfl.jpg",
+        video: "https://www.youtube.com/embed/EICzQZK0dnQ"
+    }
+];

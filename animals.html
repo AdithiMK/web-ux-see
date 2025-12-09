@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endangered Animals</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1> Endangered Animals</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="animals.html?status=critically-endangered" class="nav-critically-endangered">Critically Endangered</a></li>
+                <li><a href="animals.html?status=endangered" class="nav-endangered">Endangered</a></li>
+                <li><a href="animals.html?status=vulnerable" class="nav-vulnerable">Vulnerable</a></li>
+                <li><a href="animals.html?status=near-threatened" class="nav-near-threatened">Near Threatened</a></li>
+                <li><a href="info.html">Conservation & Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div id="animals-container">
+                <!-- Animals will be loaded here -->
+            </div>
+            
+            <div id="animal-detail" class="animal-detail-view" style="display: none;">
+                <!-- Animal detail will be loaded here -->
+            </div>
+
+            <div class="navigation-buttons" id="nav-buttons">
+                <!-- Next/Previous buttons will be loaded here -->
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About This Project</h3>
+                    <p>Educational encyclopedia showcasing 24 endangered species across four conservation levels to raise awareness and inspire wildlife protection.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Conservation Mission</h3>
+                    <p>Protecting biodiversity through education. Every species matters for healthy ecosystems and our planet's future.</p>
+                </div>
+                
+                <div class="footer-section">
+    <h3>Quick Contact</h3>
+    <p>contact@savewildlife.org</p>
+    <a href="info.html#feedback-form" class="footer-btn">Send Feedback</a>
+</div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Endangered Animals Encyclopedia. Together we can make a difference.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="animals-data.js"></script>
+    <script src="animals-script.js"></script>
+</body>
+</html>

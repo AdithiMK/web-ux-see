@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conservation & Contact - Endangered Animals</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1> Endangered Animals</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="animals.html?status=critically-endangered" class="nav-critically-endangered">Critically Endangered</a></li>
+                <li><a href="animals.html?status=endangered" class="nav-endangered">Endangered</a></li>
+                <li><a href="animals.html?status=vulnerable" class="nav-vulnerable">Vulnerable</a></li>
+                <li><a href="animals.html?status=near-threatened" class="nav-near-threatened">Near Threatened</a></li>
+                <li><a href="info.html" class="active">Conservation & Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- Navigation Buttons -->
+            <div class="navigation-buttons">
+                <a href="animals.html?status=near-threatened" class="nav-btn">
+                    ← Previous: Near Threatened
+                </a>
+            </div>
+
+            <!-- Hero Section -->
+            <section class="info-hero">
+                <h1>Join the Conservation Movement</h1>
+                <p>Together we can protect our planet's most vulnerable species</p>
+            </section>
+
+            <!-- Conservation Section -->
+            <section class="info-card conservation-card">
+                <div class="card-header">
+                    <h2>Our Conservation Mission</h2>
+                    <div class="color-bar green-bar"></div>
+                </div>
+                <div class="card-content">
+                    <p>Every species plays a vital role in maintaining the delicate balance of our ecosystems. The loss of biodiversity affects not just wildlife, but human communities that depend on healthy environments for survival.</p>
+                    
+                    <div class="conservation-highlights">
+                        <div class="highlight-item">
+                            <h3> Protection Efforts</h3>
+                            <p>Establishing protected areas, anti-poaching patrols, and wildlife corridors to ensure safe habitats for endangered species.</p>
+                        </div>
+                        
+                        <div class="highlight-item">
+                            <h3> Scientific Research</h3>
+                            <p>Conducting population studies, genetic analysis, and behavioral research to inform conservation strategies.</p>
+                        </div>
+                        
+                        <div class="highlight-item">
+                            <h3> Community Education</h3>
+                            <p>Engaging local communities through educational programs that promote sustainable living and wildlife coexistence.</p>
+                        </div>
+                        
+                        <div class="highlight-item">
+                            <h3> Habitat Restoration</h3>
+                            <p>Replanting native vegetation, cleaning waterways, and restoring natural landscapes to support wildlife recovery.</p>
+                        </div>
+                    </div>
+                    
+                    <p class="call-to-action">Your awareness and actions contribute to global conservation efforts. Every small step counts in preserving our natural heritage for future generations.</p>
+                </div>
+            </section>
+
+            
+            <!-- Contact Section -->
+            <section class="info-card contact-card">
+                <div class="card-header">
+                    <h2> Contact Us</h2>
+                    <div class="color-bar blue-bar"></div>
+                </div>
+                <div class="card-content">
+                    <p>We're passionate about wildlife conservation and would love to connect with you! Whether you have questions, suggestions, or want to collaborate, reach out to us.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>contact@savewildlife.org</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <div>
+                                <strong>Call us</strong>
+                                <p>7978785742</p>
+                                <p>9898659865</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <div>
+                                <strong>Headquarters</strong>
+                                <p>123 Conservation4all ,Bangalore ,India ,560035 </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Feedback Form -->
+           
+<section class="info-card feedback-card" id="feedback-form">
+    <div class="card-header">
+        <h2> Your Feedback Matters</h2>
+        <div class="color-bar purple-bar"></div>
+    </div>
+    <div class="card-content">
+        <p>Help us improve! Share your thoughts, suggestions, or report any issues. We read every message and appreciate your input.</p>
+        
+        <form class="feedback-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">Your Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Your Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Your Message *</label>
+                <textarea id="message" name="message" rows="6" placeholder="Tell us what's on your mind..." required></textarea>
+            </div>
+            
+            <button type="submit" class="submit-btn">
+                <span> Send Message</span>
+            </button>
+        </form>
+    </div>
+</section>
+<script>
+    // Smooth scroll to feedback form when URL has #feedback-form
+    document.addEventListener('DOMContentLoaded', function() {
+        if (window.location.hash === '#feedback-form') {
+            const feedbackForm = document.getElementById('feedback-form');
+            if (feedbackForm) {
+                setTimeout(() => {
+                    feedbackForm.scrollIntoView({ behavior: 'smooth' });
+                }, 100);
+            }
+        }
+    });
+    
+    // Existing form handling
+    document.querySelector('.feedback-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert(' Thank you for your valuable feedback! We will get back to you soon.');
+        this.reset();
+    });
+</script>
+
+            <!-- Bottom Navigation -->
+            <div class="navigation-buttons">
+                <a href="animals.html?status=near-threatened" class="nav-btn">
+                    ← Previous: Near Threatened
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About This Project</h3>
+                    <p>Educational encyclopedia showcasing 24 endangered species across four conservation levels to raise awareness and inspire wildlife protection.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Conservation Mission</h3>
+                    <p>Protecting biodiversity through education. Every species matters for healthy ecosystems and our planet's future.</p>
+                </div>
+                
+                <div class="footer-section">
+    <h3>Quick Contact</h3>
+    <p>contact@savewildlife.org</p>
+    <a href="#feedback-form" class="footer-btn">Send Feedback</a>
+</div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Endangered Animals Encyclopedia. Together we can make a difference.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+</body>
+</html>

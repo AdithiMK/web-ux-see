@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endangered Animals Encyclopedia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>Endangered Animals</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="animals.html?status=critically-endangered" class="nav-critically-endangered">Critically Endangered</a></li>
+                <li><a href="animals.html?status=endangered" class="nav-endangered">Endangered</a></li>
+                <li><a href="animals.html?status=vulnerable" class="nav-vulnerable">Vulnerable</a></li>
+                <li><a href="animals.html?status=near-threatened" class="nav-near-threatened">Near Threatened</a></li>
+                <li><a href="info.html">Conservation & Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Protecting Our Planet's Most Vulnerable Species</h2>
+                <p>Explore the world's most endangered animals and learn how we can help protect them from extinction.</p>
+            </div>
+        </section>
+
+        <section class="introduction">
+            <div class="container">
+                <h2>What Does It Mean to Be Endangered?</h2>
+                <p>Endangered species are animals that face a very high risk of extinction in the wild. The International Union for Conservation of Nature (IUCN) classifies species into different categories based on their risk of extinction:</p>
+                
+                <div class="status-cards">
+                    <div class="status-card critically-endangered">
+                        <h3>Critically Endangered</h3>
+                        <p>Facing an extremely high risk of extinction in the wild</p>
+                        <a href="animals.html?status=critically-endangered" class="btn btn-red">Explore Species</a>
+                    </div>
+                    <div class="status-card endangered">
+                        <h3>Endangered</h3>
+                        <p>Facing a very high risk of extinction in the wild</p>
+                        <a href="animals.html?status=endangered" class="btn btn-orange">Explore Species</a>
+                    </div>
+                    <div class="status-card vulnerable">
+                        <h3>Vulnerable</h3>
+                        <p>Facing a high risk of extinction in the wild</p>
+                        <a href="animals.html?status=vulnerable" class="btn btn-yellow">Explore Species</a>
+                    </div>
+                    <div class="status-card near-threatened">
+                        <h3>Near Threatened</h3>
+                        <p>Close to qualifying for threatened status</p>
+                        <a href="animals.html?status=near-threatened" class="btn btn-green">Explore Species</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-facts">
+            <div class="container">
+                <h2>Why Conservation Matters</h2>
+                <div class="facts-grid">
+                    <div class="fact">
+                        <h3>42,100+</h3>
+                        <p>Species are threatened with extinction</p>
+                    </div>
+                    <div class="fact">
+                        <h3>28%</h3>
+                        <p>Of all assessed species are at risk</p>
+                    </div>
+                    <div class="fact">
+                        <h3>1 Million</h3>
+                        <p>Species face extinction in coming decades</p>
+                    </div>
+                </div>
+
+                <!-- Navigation to start the journey -->
+                <div class="navigation-buttons" style="justify-content: center; margin-top: 3rem;">
+                    <a href="animals.html?status=critically-endangered" class="nav-btn" style="background: linear-gradient(135deg, #e74c3c, #c0392b);">
+                        Start Exploring: Critically Endangered →
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About This Project</h3>
+                    <p>Educational encyclopedia showcasing 24 endangered species across four conservation levels to raise awareness and inspire wildlife protection.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Conservation Mission</h3>
+                    <p>Protecting biodiversity through education. Every species matters for healthy ecosystems and our planet's future.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Contact</h3>
+                    <p>contact@savewildlife.org</p>
+                    <a href="info.html#feedback-form" class="footer-btn">Send Feedback</a>
+                </div>
+                
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Endangered Animals Encyclopedia. Together we can make a difference.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
